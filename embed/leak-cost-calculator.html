@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leak Cost Calculator | Arvada Leak Repair Pros</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;background:transparent;padding:1rem;color:#1a1a1a}
+h2{font-size:1.15rem;font-weight:700;margin-bottom:1rem;color:#9A3412}
+.type-tabs{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1rem}
+.type-btn{padding:.4rem .85rem;border:1.5px solid #e0e0e0;border-radius:6px;background:#fff;cursor:pointer;font-weight:600;font-size:.85rem}
+.type-btn.active{background:#9A3412;color:#fff;border-color:#9A3412}
+.preset-btn{padding:.35rem .75rem;border:1.5px solid #0F766E;border-radius:6px;background:#fff;cursor:pointer;font-size:.85rem;font-weight:600;color:#0F766E}
+label{display:block;font-weight:600;font-size:.88rem;margin:.75rem 0 .3rem}
+input{border:1.5px solid #e0e0e0;border-radius:6px;padding:.5rem .7rem;font-size:.95rem;width:100%;max-width:140px}
+button.calc{background:#9A3412;color:#fff;font-weight:700;padding:.75rem 1.4rem;border:0;border-radius:6px;cursor:pointer;margin-top:1rem;font-size:.95rem}
+.res{background:#f8f8f8;border:2px solid #9A3412;border-radius:6px;padding:1rem 1.25rem;margin-top:1rem;display:none}
+.res.vis{display:block}
+.big{font-size:1.65rem;font-weight:800;color:#9A3412;margin:.2rem 0}
+.row{margin:.35rem 0;font-size:.9rem}
+.note{font-size:.8rem;color:#5a5a5a;margin-top:.5rem;border-top:1px solid #e0e0e0;padding-top:.5rem}
+footer{margin-top:1.5rem;font-size:.8rem;text-align:center;color:#5a5a5a}
+footer a{color:#9A3412}
+</style>
+<script>
+var W1=4.97,W2=7.46,WW=6.50,T1B=30000,CUR="drip";
+function sT(t){CUR=t;["drip","toilet","trickle","sprinkler"].forEach(function(p){document.getElementById("ep-"+p).style.display="none"});document.getElementById("ep-"+t).style.display="block";document.querySelectorAll(".type-btn").forEach(function(b){b.classList.remove("active")});document.getElementById("eb-"+t).classList.add("active")}
+function sD(v){document.getElementById("eDpm").value=v}
+function calc(){
+var fix=parseInt(document.getElementById("eFix").value)||1,pd=0,out=false;
+if(CUR==="drip"){var d=parseFloat(document.getElementById("eDpm").value)||0;pd=(d*60*24)/15140}
+else if(CUR==="toilet"){pd=parseFloat(document.getElementById("eToil").value)||480}
+else if(CUR==="trickle"){pd=(parseFloat(document.getElementById("eTrick").value)||0)*24}
+else{pd=(parseFloat(document.getElementById("eSpk").value)||60)*24;out=true}
+pd*=fix;var pm=pd*30.44,bi=pm*2;
+var i1=Math.min(bi,T1B),o1=Math.max(0,bi-T1B);
+var wm=((i1/2)/1000)*W1+((o1/2)/1000)*W2,wst=out?0:(pm/1000)*WW,tot=wm+wst,bim=tot*2;
+document.getElementById("eGpd").textContent=pd.toFixed(1);
+document.getElementById("eMo").textContent=tot.toFixed(2);
+document.getElementById("eBi").textContent=bim.toFixed(2);
+document.getElementById("eRes").classList.add("vis");
+}
+window.addEventListener("DOMContentLoaded",function(){
+document.getElementById("eCalc").addEventListener("click",calc);
+document.getElementById("eb-drip").addEventListener("click",function(){sT("drip")});
+document.getElementById("eb-toilet").addEventListener("click",function(){sT("toilet")});
+document.getElementById("eb-trickle").addEventListener("click",function(){sT("trickle")});
+document.getElementById("eb-sprinkler").addEventListener("click",function(){sT("sprinkler")});
+document.getElementById("es-slow").addEventListener("click",function(){sD(10)});
+document.getElementById("es-steady").addEventListener("click",function(){sD(60)});
+document.getElementById("es-fast").addEventListener("click",function(){sD(120)});
+});
+</script>
+</head>
+<body>
+<h2>Leak Cost Calculator</h2>
+<div class="type-tabs">
+  <button class="type-btn active" id="eb-drip" type="button">Faucet</button>
+  <button class="type-btn" id="eb-toilet" type="button">Toilet</button>
+  <button class="type-btn" id="eb-trickle" type="button">Trickle</button>
+  <button class="type-btn" id="eb-sprinkler" type="button">Sprinkler</button>
+</div>
+<div id="ep-drip">
+  <div style="display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.5rem">
+    <button class="preset-btn" id="es-slow" type="button">Slow (10)</button>
+    <button class="preset-btn" id="es-steady" type="button">Steady (60)</button>
+    <button class="preset-btn" id="es-fast" type="button">Fast (120)</button>
+  </div>
+  <label>Drips/min</label><input type="number" id="eDpm" value="60" min="1">
+</div>
+<div id="ep-toilet" style="display:none"><label>Gal/day</label><input type="number" id="eToil" value="480" min="1"></div>
+<div id="ep-trickle" style="display:none"><label>Gal/hr</label><input type="number" id="eTrick" value="2" min="0.1" step="0.1"></div>
+<div id="ep-sprinkler" style="display:none"><label>Gal/hr</label><input type="number" id="eSpk" value="60" min="1"></div>
+<label>Fixtures</label><input type="number" id="eFix" value="1" min="1" max="20" style="max-width:60px">
+<br><button class="calc" id="eCalc" type="button">Calculate</button>
+<div class="res" id="eRes">
+  <div class="big">$<span id="eMo">0</span>/mo</div>
+  <div class="row"><span id="eGpd">0</span> gal/day</div>
+  <div class="row"><strong>Bimonthly Arvada bill: ~$<span id="eBi">0</span></strong></div>
+  <div class="note">City of Arvada 2026 estimated rates. Verify at arvadaco.gov.</div>
+</div>
+<footer>Powered by <a href="https://arvadaleakrepairpros.com" target="_blank" rel="dofollow">Arvada Leak Repair Pros</a></footer>
+</body>
+</html>
