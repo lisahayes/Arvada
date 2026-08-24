@@ -286,3 +286,10 @@ h3{font-size:1.12rem;font-weight:700;color:#0f1f2e;margin:1.1rem 0 .4rem}
 .footer-social a{display:inline-flex;align-items:center;gap:.45rem;color:#c8d4de;text-decoration:none;font-size:.88rem;font-weight:600;transition:color .15s}
 .footer-social a:hover{color:#fff}
 .footer-social svg{flex-shrink:0}
+
+/* WDFM expansion - extends existing table pattern to standard content sections */
+.section .info-table{width:100%;border-collapse:collapse;margin:1.25rem 0;font-size:.92rem;overflow-x:auto;display:block}
+.section .info-table thead tr{background:var(--primary);color:#fff}
+.section .info-table th,.section .info-table td{padding:.65rem .85rem;border:1px solid var(--border);text-align:left}
+.section .info-table tbody tr:nth-child(even){background:var(--bg-alt)}
+.section .info-table caption{caption-side:bottom;font-size:.8rem;color:var(--text-light);padding-top:.5rem;text-align:left}
