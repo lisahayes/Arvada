@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" width="860" height="460" role="img"><title>Illustration: basement sump pit cross-section with a pump, float switch, check valve and discharge pipe, with groundwater entering the pit</title><rect width="860" height="460" fill="#f6efe1"/><rect x="0" y="170" width="860" height="290" fill="#b98f5f"/>
+<rect x="0" y="160" width="860" height="26" fill="#cfc8bb" stroke="#a89f8f" stroke-width="3"/>
+<path d="M250 186 v220 q0 30 30 30 h200 q30 0 30 -30 v-220" fill="#ece2cd" stroke="#8a7a5c" stroke-width="5"/>
+<rect x="256" y="330" width="248" height="100" fill="#bfe0ee"/>
+<rect x="320" y="300" width="90" height="110" rx="14" fill="#1d4637"/>
+<rect x="360" y="130" width="22" height="172" fill="#e9e4da" stroke="#8a7a5c" stroke-width="3"/>
+<path d="M371 130 h300" stroke="#8a7a5c" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="440" cy="330" r="16" fill="#a94b25"/><path d="M410 340 L428 334" stroke="#1d4637" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="376" cy="220" r="16" fill="#e3ede5" stroke="#1d4637" stroke-width="4"/><path d="M366 220 h20" stroke="#1d4637" stroke-width="4"/>
+<path d="M600 300 q-40 -10 -80 10 M600 350 q-40 0 -80 10" fill="none" stroke="#3d8fb5" stroke-width="4" stroke-dasharray="8 8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="260" font-family="Arial,sans-serif" font-size="18" fill="#fff">groundwater in</text>
+<text x="400" y="214" font-family="Arial,sans-serif" font-size="17" fill="#1d4637">check valve</text>
+<text x="40" y="60" font-family="Georgia,serif" font-size="30" fill="#1d4637" font-weight="700">Sump pit, pump and float</text>
+<text x="40" y="92" font-family="Arial,sans-serif" font-size="18" fill="#5b5446">Leaks hide at the check valve, the discharge joints and the pit wall</text></svg>

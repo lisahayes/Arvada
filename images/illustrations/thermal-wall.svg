@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" width="860" height="460" role="img"><title>Illustration: a thermal camera screen showing a warm leak plume behind a wall that looks dry to the eye</title><rect width="860" height="460" fill="#f6efe1"/><rect x="80" y="60" width="440" height="340" rx="10" fill="#e9e3d6" stroke="#b6ad9b" stroke-width="4"/>
+<rect x="560" y="80" width="250" height="300" rx="26" fill="#1d4637"/>
+<rect x="582" y="104" width="206" height="170" rx="10" fill="#2b2a5e"/>
+<path d="M600 250 C640 220 660 160 700 150 S760 200 772 250 Z" fill="#7b2fa0"/>
+<path d="M630 250 C660 220 670 180 700 172 S745 210 752 250 Z" fill="#e2552c"/>
+<path d="M660 250 C680 228 690 200 700 196 S726 222 732 250 Z" fill="#ffd34d"/>
+<circle cx="685" cy="330" r="26" fill="#a94b25"/>
+<path d="M120 300 C200 260 240 200 300 190 S420 240 470 300" fill="none" stroke="#3d8fb5" stroke-width="5" stroke-dasharray="10 10" opacity=".6"/>
+<text x="100" y="440" font-family="Georgia,serif" font-size="26" fill="#1d4637" font-weight="700">The wall looks dry; the camera sees the plume</text></svg>

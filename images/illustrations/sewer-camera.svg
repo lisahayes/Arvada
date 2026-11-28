@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" width="860" height="460" role="img"><title>Illustration: a push camera inside a buried sewer lateral approaching a joint with root intrusion, with the camera view shown on a monitor</title><rect width="860" height="460" fill="#f6efe1"/><rect x="0" y="150" width="860" height="310" fill="#b98f5f"/>
+<path d="M0 150 C200 140 380 160 560 146 S760 140 860 152 V166 H0Z" fill="#7a9a6b"/>
+<path d="M40 330 L820 300" stroke="#6f6a63" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40 330 L820 300" stroke="#a9a39a" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M590 290 q20 -60 70 -100 M600 300 q40 -30 90 -40 M610 296 q10 30 50 60" fill="none" stroke="#6b4a2a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M620 300 c10 -8 20 8 30 -2 c8 8 18 -6 26 2" fill="none" stroke="#6b4a2a" stroke-width="4"/>
+<path d="M60 329 L440 315" stroke="#a94b25" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(450 314) rotate(-2)"><rect x="-8" y="-13" width="48" height="26" rx="8" fill="#1d4637"/><circle cx="42" cy="0" r="9" fill="#ffe08a"/><path d="M52 -10 l70 -18 M52 10 l70 18" stroke="#ffe08a" stroke-width="3" opacity=".8"/></g>
+<rect x="560" y="40" width="250" height="150" rx="16" fill="#fffaf1" stroke="#1d4637" stroke-width="4"/>
+<circle cx="685" cy="115" r="52" fill="#3a3630"/><circle cx="685" cy="115" r="30" fill="#1d1b18"/><path d="M660 95 q25 25 50 0 M670 130 q15 -15 30 0" stroke="#6b4a2a" stroke-width="4" fill="none"/>
+<text x="40" y="60" font-family="Georgia,serif" font-size="30" fill="#1d4637" font-weight="700">Camera before shovel</text>
+<text x="40" y="94" font-family="Arial,sans-serif" font-size="18" fill="#5b5446">A push camera finds root entry and breaks in a sewer lateral</text></svg>

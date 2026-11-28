@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" width="860" height="460" role="img"><title>Illustration: garbage disposal under a kitchen sink with drips marked at the sink flange, the drain arm gasket, the dishwasher hose and the unit body</title><rect width="860" height="460" fill="#f6efe1"/><rect x="80" y="60" width="700" height="40" rx="8" fill="#cfc8bb" stroke="#8f887b" stroke-width="3"/>
+<path d="M300 100 v24 h120 v-24" fill="#d8d2c6" stroke="#8f887b" stroke-width="3"/>
+<rect x="320" y="124" width="80" height="30" rx="6" fill="#9aa3a8" stroke="#5f686d" stroke-width="3"/>
+<rect x="300" y="154" width="120" height="170" rx="26" fill="#6f7c83" stroke="#3f494e" stroke-width="4"/>
+<rect x="300" y="210" width="120" height="16" fill="#58646a"/>
+<path d="M420 200 h80 q20 0 20 20 v70 q0 40 40 40 h40 q30 0 30 -30 v-40" fill="none" stroke="#e9e4da" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M420 200 h80 q20 0 20 20 v70 q0 40 40 40 h40 q30 0 30 -30 v-40" fill="none" stroke="#8a7a5c" stroke-width="3"/>
+<path d="M300 280 h-60" stroke="#e9e4da" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#3d8fb5"><circle cx="330" cy="342" r="7"/><circle cx="340" cy="362" r="5"/><circle cx="430" cy="214" r="6"/><circle cx="432" cy="232" r="4"/><circle cx="398" cy="142" r="6"/></g>
+<g font-family="Arial,sans-serif" font-size="17" fill="#1d4637"><text x="440" y="150">sink flange seal</text><text x="450" y="190">drain arm gasket</text><text x="120" y="360">body crack or worn seal</text><text x="120" y="268">dishwasher hose</text></g>
+<text x="80" y="420" font-family="Georgia,serif" font-size="28" fill="#1d4637" font-weight="700">Where a disposal usually leaks</text></svg>

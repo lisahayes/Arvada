@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" width="860" height="460" role="img"><title>Illustration: tracer gas from a cylinder pushed through a drained buried copper line, rising through the slab at the leak to a detector above</title><rect width="860" height="460" fill="#f6efe1"/><rect x="0" y="230" width="860" height="230" fill="#b98f5f"/><rect x="0" y="200" width="860" height="36" fill="#cfc8bb" stroke="#a89f8f" stroke-width="3"/>
+<rect x="0" y="340" width="860" height="18" rx="9" fill="#c2793f" stroke="#8a4f22" stroke-width="3"/>
+<g fill="#ffffff" stroke="#2a6049" stroke-width="2" opacity=".9"><circle cx="560" cy="330" r="7"/><circle cx="552" cy="300" r="6"/><circle cx="566" cy="272" r="5"/><circle cx="556" cy="246" r="5"/><circle cx="562" cy="214" r="4"/><circle cx="560" cy="186" r="4"/></g>
+<rect x="70" y="60" width="70" height="140" rx="22" fill="#2a6049"/><rect x="92" y="40" width="26" height="24" rx="6" fill="#8f887b"/>
+<path d="M105 40 V20 H230 V340" fill="none" stroke="#a94b25" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="520" y="146" width="80" height="50" rx="12" fill="#fffaf1" stroke="#1d4637" stroke-width="4"/><path d="M560 196 V200" stroke="#1d4637" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M534 172 h12 l6 -10 l8 20 l6 -10 h12" fill="none" stroke="#a94b25" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="250" y="56" font-family="Georgia,serif" font-size="30" fill="#1d4637" font-weight="700">Tracer gas finds the quiet leaks</text>
+<text x="250" y="88" font-family="Arial,sans-serif" font-size="18" fill="#5b5446">A safe hydrogen and nitrogen mix rises through soil or concrete</text>
+<text x="250" y="112" font-family="Arial,sans-serif" font-size="18" fill="#5b5446">where the drained line is leaking; a detector picks it up.</text></svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" width="860" height="460" role="img"><title>Illustration: home irrigation layout from the water meter through the backflow preventer and an always-pressurized main line to the zone valves and sprinkler heads, with a leak on the main line leaving a wet patch</title><rect width="860" height="460" fill="#f6efe1"/><rect x="0" y="120" width="860" height="340" fill="#8fb07a"/>
+<path d="M0 120 H860" stroke="#7a9a6b" stroke-width="6"/>
+<rect x="30" y="130" width="70" height="60" rx="8" fill="#9c9488" stroke="#6f6a63" stroke-width="3"/><text x="65" y="166" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#fff">meter</text>
+<path d="M100 160 H230" stroke="#c2793f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="230" y="140" width="56" height="40" rx="8" fill="#e3ede5" stroke="#1d4637" stroke-width="3"/><text x="258" y="200" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#1d4637">backflow</text>
+<path d="M286 160 H470" stroke="#e9e4da" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M286 160 H470" stroke="#8f887b" stroke-width="2"/>
+<g fill="#3d8fb5"><circle cx="390" cy="176" r="6"/><circle cx="402" cy="190" r="5"/></g><ellipse cx="395" cy="200" rx="46" ry="14" fill="#5d7f56" opacity=".8"/>
+<rect x="470" y="135" width="120" height="60" rx="10" fill="#2f2f2f" opacity=".85"/><text x="530" y="170" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#fff">zone valves</text>
+<path d="M590 150 H800 V300 M590 165 H700 V420 M590 180 H620 V420" stroke="#e9e4da" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#fffaf1" stroke="#1d4637" stroke-width="3"><circle cx="800" cy="230" r="9"/><circle cx="800" cy="300" r="9"/><circle cx="700" cy="300" r="9"/><circle cx="700" cy="420" r="9"/><circle cx="620" cy="320" r="9"/><circle cx="620" cy="420" r="9"/></g>
+<path d="M330 210 L330 300" stroke="#1d4637" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="150" y="300" width="360" height="110" rx="14" fill="#fffaf1" stroke="#1d4637" stroke-width="3"/>
+<text x="170" y="332" font-family="Georgia,serif" font-size="19" fill="#1d4637" font-weight="700">Main line: always pressurized</text>
+<text x="170" y="358" font-family="Arial,sans-serif" font-size="15" fill="#3d3a33">A leak before the zone valves runs every day,</text>
+<text x="170" y="380" font-family="Arial,sans-serif" font-size="15" fill="#3d3a33">so the ground stays wet on non-watering days.</text>
+<text x="150" y="440" font-family="Arial,sans-serif" font-size="15" fill="#1d4637">Laterals and heads after the valves leak only when their zone runs.</text>
+<text x="40" y="60" font-family="Georgia,serif" font-size="30" fill="#1d4637" font-weight="700">Where a sprinkler leak sits tells you when it runs</text>
+<text x="40" y="94" font-family="Arial,sans-serif" font-size="18" fill="#5b5446">Diagram of a home irrigation system from the meter to the heads</text></svg>

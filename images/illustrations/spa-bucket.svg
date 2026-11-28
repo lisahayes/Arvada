@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" width="860" height="460" role="img"><title>Illustration: a hot tub and a bucket set on its step, with marked water lines for a bucket test and a drip from the cabinet</title><rect width="860" height="460" fill="#f6efe1"/><rect x="80" y="150" width="440" height="230" rx="26" fill="#8a6a4a" stroke="#5e472f" stroke-width="5"/>
+<path d="M80 200 H520 M80 250 H520 M80 300 H520 M80 350 H520" stroke="#6f5338" stroke-width="3"/>
+<rect x="100" y="120" width="400" height="60" rx="20" fill="#bfe0ee" stroke="#2a6049" stroke-width="4"/>
+<path d="M100 150 H500" stroke="#3d8fb5" stroke-width="3" stroke-dasharray="8 8"/>
+<rect x="250" y="70" width="80" height="80" rx="8" fill="#e9e4da" stroke="#8f887b" stroke-width="4"/><rect x="254" y="104" width="72" height="42" fill="#bfe0ee"/>
+<path d="M250 104 h-16 M330 104 h16" stroke="#a94b25" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#3d8fb5"><circle cx="470" cy="392" r="7"/><circle cx="486" cy="410" r="5"/><ellipse cx="470" cy="430" rx="40" ry="6" fill="#bfe0ee"/></g>
+<text x="560" y="150" font-family="Georgia,serif" font-size="28" fill="#1d4637" font-weight="700">Spa bucket test</text>
+<text x="560" y="188" font-family="Arial,sans-serif" font-size="18" fill="#5b5446">Mark the spa and the bucket</text>
+<text x="560" y="214" font-family="Arial,sans-serif" font-size="18" fill="#5b5446">water lines. Cover on, pump off.</text>
+<text x="560" y="240" font-family="Arial,sans-serif" font-size="18" fill="#5b5446">After a day, a bigger drop in</text>
+<text x="560" y="266" font-family="Arial,sans-serif" font-size="18" fill="#5b5446">the spa than the bucket means</text>
+<text x="560" y="292" font-family="Arial,sans-serif" font-size="18" fill="#5b5446">a leak, not evaporation.</text></svg>
